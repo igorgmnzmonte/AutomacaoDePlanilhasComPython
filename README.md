@@ -37,7 +37,7 @@ Com **Python, Pandas e openpyxl**, você transforma tarefas repetitivas em scrip
 | Bloco | Horário | Duração | Módulo | Tópicos Abordados |
 | :---: | :---: | :---: | :--- | :--- |
 | **1** | **14:00 - 14:35** | 35 min | **Introdução ao Ambiente e Python Essencial** | Primeiros passos no Google Colab e atalhos; tipos de dados fundamentais (`int`, `float`, `str`, `bool`); variáveis; cálculo de grandezas elétricas e mecânicas com rigor conceitual; coleções de sensores e listas de medições. |
-| **2** | **14:35 - 15:25** | 50 min | **Automação de Planilhas com Pandas** | Leitura de planilha Excel real (`.xlsx`) com `pd.read_excel()`; auditoria de nulos com coluna de rastreabilidade (`Custo_Imputado`); imputação de dados com `.fillna()`; discussão de unidades heterogêneas e BDI; agregações e tabelas dinâmicas com `groupby()`. |
+| **2** | **14:35 - 15:25** | 50 min | **Automação de Planilhas com Pandas** | Leitura de planilha Excel real (`.xlsx`) com `pd.read_excel()`; auditoria de nulos com coluna de rastreabilidade (`Custo_Imputado`); imputação de dados com `.fillna()`; discussão de unidades heterogêneas e taxa de frete; agregações e tabelas dinâmicas com `groupby()`. |
 | ☕ | **15:25 - 15:40** | 15 min | **Intervalo Estratégico & Networking** | Pausa para café, descanso e suporte técnico personalizado. |
 | **3** | **15:40 - 16:15** | 35 min | **Visualização Técnica com Matplotlib** | Anatomia `fig, ax`; gráfico de barras executivo com a API moderna `ax.bar_label()`; leitura de dados de sensores e gráfico de monitoramento térmico com linhas de alarme normativas e destaque visual de pontos críticos. |
 | **4** | **16:15 - 16:45** | 30 min | **Desafio Integrado e openpyxl Profissional** | Resolução do case de auditoria de compras com autoverificação (`assert`); formatação executiva no Excel com `openpyxl` (cabeçalho azul marinho estilizado, larguras automáticas, congelamento de painel `A2`, autofiltro e formato moeda); exportação de gráfico em 300 DPI. |
@@ -54,7 +54,7 @@ Você tem duas formas de executar a oficina:
 2. Clique em **Upload / Fazer Upload** e selecione o arquivo:
    * **Alunos/Participantes:** Selecione [`Guia_do_Aluno.ipynb`](Guia_do_Aluno.ipynb).
    * **Instrutores:** Selecione [`AnalisedeDadoscomPython.ipynb`](AnalisedeDadoscomPython.ipynb).
-3. Faça o upload do arquivo de dados [`dados_engenharia.xlsx`](dados_engenharia.xlsx) na barra lateral esquerda de arquivos do Colab.
+3. Faça o upload do arquivo [`dados_engenharia.xlsx`](dados_engenharia.xlsx) na barra lateral de arquivos do Colab *(caso esqueça, os cadernos baixam a planilha automaticamente do repositório!)*.
 4. Pronto! Tudo roda diretamente na nuvem do Google sem necessidade de instalação local.
 
 ### Opção 2: Localmente em sua Máquina (VS Code ou JupyterLab)
@@ -110,6 +110,15 @@ AutomacaoDePlanilhasComPython/
 Ao utilizar ferramentas de IA generativa (ChatGPT, Gemini, Claude, Copilot):
 * **Princípio do Sigilo:** Nunca compartilhe tabelas com custos reais de fornecedores, orçamentos confidenciais de licitações, margens de lucro ou dados pessoais de colaboradores (LGPD).
 * **Sanitização de Dados:** Sempre anonimize seus dados antes de solicitar ajuda a uma IA, trocando nomes de empresas por `'Fornecedor A'`, `'Equipamento X'` e valores numéricos por dados sintéticos.
+
+---
+
+## 🗺️ Roadmap de Evolução Pós-Oficina
+Para consolidar e expandir suas habilidades em automação de engenharia:
+1. **Automação em Lote (Batch):** Consolidar dezenas de arquivos Excel de uma pasta em um único relatório usando `glob` e laços `for`.
+2. **Visualização Avançada:** Criar gráficos estatísticos e dashboards interativos com `seaborn` e `plotly`.
+3. **Modelos Legados:** Automatizar macros e planilhas complexas com `openpyxl` e `xlwings`.
+4. **Agendamento de Scripts:** Executar análises periodicamente via `cron` (Linux/macOS) ou Agendador de Tarefas do Windows.
 
 ---
 
