@@ -1,0 +1,21 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints*/
+
+# Arquivos gerados durante a execução da oficina (opcional)
+*.xlsx
+*.png
+
+# IDEs e editores
+.vscode/
+.idea/
