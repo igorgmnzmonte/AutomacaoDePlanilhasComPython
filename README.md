@@ -49,7 +49,9 @@ Você tem duas formas de executar a oficina:
 
 ### Opção 1: Direto no Navegador via Google Colab (Recomendada para Alunos)
 1. Acesse o [Google Colab](https://colab.research.google.com/).
-2. Clique em **Upload / Fazer Upload** e selecione o arquivo [`AnalisedeDadoscomPython.ipynb`](AnalisedeDadoscomPython.ipynb).
+2. Clique em **Upload / Fazer Upload** e selecione o arquivo:
+   * **Alunos/Participantes:** Selecione [`Guia_do_Aluno.ipynb`](Guia_do_Aluno.ipynb).
+   * **Instrutores:** Selecione [`AnalisedeDadoscomPython.ipynb`](AnalisedeDadoscomPython.ipynb).
 3. Pronto! Não é necessário instalar nada em seu computador; tudo roda diretamente na nuvem do Google.
 
 ### Opção 2: Localmente em sua Máquina (VS Code ou JupyterLab)
@@ -82,7 +84,8 @@ jupyter lab
 
 ```text
 AutomacaoDePlanilhasComPython/
-├── AnalisedeDadoscomPython.ipynb   # Caderno interativo e didático completo da oficina
+├── Guia_do_Aluno.ipynb             # 🎓 Caderno do Participante (Teoria, exercícios "Mão na Massa", dicas e gabarito)
+├── AnalisedeDadoscomPython.ipynb   # 👨‍🏫 Caderno do Instrutor (Roteiro com minutagem, condução e código mestre resolvido)
 ├── requirements.txt               # Lista de bibliotecas para execução local
 ├── README.md                      # Documento descritivo e guia da oficina
 └── .gitignore                     # Arquivos e pastas ignorados pelo controle de versão
