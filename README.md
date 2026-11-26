@@ -1,4 +1,4 @@
-# 🚀 Oficina: Python e Pandas para Engenharia
+#  Oficina: Python e Pandas para Engenharia
 ### Automação de Planilhas, Análise de Dados e Visualização Técnica
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
