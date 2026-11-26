@@ -5,6 +5,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Pandas](https://img.shields.io/badge/pandas-2.0+-150458.svg)](https://pandas.pydata.org/)
 [![Matplotlib](https://img.shields.io/badge/matplotlib-3.7+-11557c.svg)](https://matplotlib.org/)
+[![openpyxl](https://img.shields.io/badge/openpyxl-3.1+-217346.svg)](https://openpyxl.readthedocs.io/)
 
 Guia oficial e prático da oficina de **Automação de Planilhas e Análise de Dados com Python**, desenvolvida especificamente para estudantes, pesquisadores e profissionais de engenharia que desejam dar o salto definitivo das rotinas manuais no Excel para a produtividade da programação.
 
@@ -22,11 +23,12 @@ No cotidiano da engenharia, planilhas tradicionais frequentemente esbarram em li
 * **Lentidão e travamentos** ao lidar com dezenas de milhares de linhas ou múltiplos arquivos.
 * **Dificuldade de reprodutibilidade**: repetir o mesmo relatório toda semana exige refazer todo o processo.
 
-Com **Python e Pandas**, você transforma tarefas repetitivas em scripts executáveis em segundos:
-1. **Auditoria confiável:** O código documenta exatamente cada passo de limpeza e cálculo.
-2. **Escalabilidade:** Processe milhões de dados de sensores ou orçamentos sem engasgar.
-3. **Integração total:** Importe de CSV/Excel, processe regras de engenharia e exporte relatórios consolidados em Excel e gráficos de alta resolução (300 DPI).
-4. **Alavancagem com IA:** Use ChatGPT e Gemini como copilotos inteligentes para acelerar sua curva de aprendizado.
+Com **Python, Pandas e openpyxl**, você transforma tarefas repetitivas em scripts executáveis em segundos:
+1. **Automação de verdade:** Importação direta de planilhas Excel reais (`dados_engenharia.xlsx`) com múltiplas abas.
+2. **Auditoria confiável:** O código documenta exatamente cada passo de limpeza, rastreando imputações de dados.
+3. **Relatórios executivos formatados:** Geração automatizada de planilhas com estilos corporativos, larguras automáticas, filtros nativos e formatação monetária brasileira (`R$ #,##0.00`).
+4. **Visualização moderna:** Gráficos técnicos com rótulos de valores, eixos cotados com unidades e destaque de violações de alarmes.
+5. **Alavancagem com IA e Segurança:** Uso de ChatGPT e Gemini como copilotos sob diretrizes rígidas de privacidade e sigilo corporativo.
 
 ---
 
@@ -34,12 +36,12 @@ Com **Python e Pandas**, você transforma tarefas repetitivas em scripts execut�
 
 | Bloco | Horário | Duração | Módulo | Tópicos Abordados |
 | :---: | :---: | :---: | :--- | :--- |
-| **1** | 14:00 - 14:35 | 35 min | **Introdução ao Ambiente e Python Essencial** | Primeiros passos no Google Colab; tipos de dados fundamentais (`int`, `float`, `str`, `bool`); variáveis; cálculo de grandezas elétricas e mecânicas (Lei de Ohm, potência); listas de medições e dicionários técnicos. |
-| **2** | 14:35 - 15:25 | 50 min | **Manipulação e Limpeza de Dados com Pandas** | Introdução ao DataFrame; inspeção rápida (`head`, `info`, `describe`); seleção e filtros condicionais; tratamento de valores nulos (`isna`, `fillna`, `dropna`); engenharia de features (colunas calculadas); agrupamentos com `groupby()` e resumos gerenciais. |
-| ☕ | 15:25 - 15:40 | 15 min | **Intervalo Estratégico & Networking** | Pausa para café, descanso e suporte técnico personalizado. |
-| **3** | 15:40 - 16:15 | 35 min | **Visualização de Dados Técnicos com Matplotlib** | A anatomia de uma figura técnica; gráficos de barras executivos com rótulos de valores; gráficos de linhas para séries temporais e limites operacionais/alarmes; paletas de cores sóbrias e legibilidade de relatórios. |
-| **4** | 16:15 - 16:45 | 30 min | **Desafio Prático Integrado e Exportação** | Resolução guiada de um case de engenharia: auditoria de custos e fornecedores de uma expansão de fábrica; geração automatizada de planilha Excel com múltiplas abas formatadas (`openpyxl`) e exportação de gráfico executivo em 300 DPI. |
-| **5** | 16:45 - 17:00 | 15 min | **IA como Co-piloto para Engenharia e Encerramento** | Framework **C-P-E-S** de engenharia de prompts para análise de dados; técnicas de resolução de erros (*tracebacks*); segurança de dados e próximos passos de aprendizado. |
+| **1** | **14:00 - 14:35** | 35 min | **Introdução ao Ambiente e Python Essencial** | Primeiros passos no Google Colab e atalhos; tipos de dados fundamentais (`int`, `float`, `str`, `bool`); variáveis; cálculo de grandezas elétricas e mecânicas com rigor conceitual; coleções de sensores e listas de medições. |
+| **2** | **14:35 - 15:25** | 50 min | **Automação de Planilhas com Pandas** | Leitura de planilha Excel real (`.xlsx`) com `pd.read_excel()`; auditoria de nulos com coluna de rastreabilidade (`Custo_Imputado`); imputação de dados com `.fillna()`; discussão de unidades heterogêneas e BDI; agregações e tabelas dinâmicas com `groupby()`. |
+| ☕ | **15:25 - 15:40** | 15 min | **Intervalo Estratégico & Networking** | Pausa para café, descanso e suporte técnico personalizado. |
+| **3** | **15:40 - 16:15** | 35 min | **Visualização Técnica com Matplotlib** | Anatomia `fig, ax`; gráfico de barras executivo com a API moderna `ax.bar_label()`; leitura de dados de sensores e gráfico de monitoramento térmico com linhas de alarme normativas e destaque visual de pontos críticos. |
+| **4** | **16:15 - 16:45** | 30 min | **Desafio Integrado e openpyxl Profissional** | Resolução do case de auditoria de compras com autoverificação (`assert`); formatação executiva no Excel com `openpyxl` (cabeçalho azul marinho estilizado, larguras automáticas, congelamento de painel `A2`, autofiltro e formato moeda); exportação de gráfico em 300 DPI. |
+| **5** | **16:45 - 17:00** | 15 min | **IA como Co-piloto, Segurança de Dados e Encerramento** | Framework **C-P-E-S** para prompts de engenharia; diagnóstico de erros (*tracebacks*); **diretrizes de segurança, sigilo corporativo e anonimização de dados (LGPD)**; roadmap e próximos passos pós-oficina. |
 
 ---
 
@@ -52,29 +54,25 @@ Você tem duas formas de executar a oficina:
 2. Clique em **Upload / Fazer Upload** e selecione o arquivo:
    * **Alunos/Participantes:** Selecione [`Guia_do_Aluno.ipynb`](Guia_do_Aluno.ipynb).
    * **Instrutores:** Selecione [`AnalisedeDadoscomPython.ipynb`](AnalisedeDadoscomPython.ipynb).
-3. Pronto! Não é necessário instalar nada em seu computador; tudo roda diretamente na nuvem do Google.
+3. Faça o upload do arquivo de dados [`dados_engenharia.xlsx`](dados_engenharia.xlsx) na barra lateral esquerda de arquivos do Colab.
+4. Pronto! Tudo roda diretamente na nuvem do Google sem necessidade de instalação local.
 
 ### Opção 2: Localmente em sua Máquina (VS Code ou JupyterLab)
 
 #### Pré-requisitos
 * Python 3.10 ou superior instalado.
-* Git (opcional).
 
 #### Passo a Passo
 ```bash
-# 1. Clone ou baixe o repositório
-git clone https://github.com/seu-usuario/AutomacaoDePlanilhasComPython.git
-cd AutomacaoDePlanilhasComPython
-
-# 2. Crie e ative um ambiente virtual isolado
+# 1. Crie e ative um ambiente virtual isolado
 python3 -m venv .venv
 source .venv/bin/activate   # No Linux/macOS
 # ou no Windows: .venv\Scripts\activate
 
-# 3. Instale as bibliotecas necessárias
+# 2. Instale as bibliotecas necessárias
 pip install -r requirements.txt
 
-# 4. Inicie o JupyterLab ou abra no VS Code
+# 3. Inicie o JupyterLab ou abra a pasta no VS Code
 jupyter lab
 ```
 
@@ -84,47 +82,46 @@ jupyter lab
 
 ```text
 AutomacaoDePlanilhasComPython/
-├── Guia_do_Aluno.ipynb             # 🎓 Caderno do Participante (Teoria, exercícios "Mão na Massa", dicas e gabarito)
+├── dados_engenharia.xlsx           # 📊 Planilha Excel real de entrada (Abas: Suprimentos_Obra e Sensores_Operacao)
+├── Guia_do_Aluno.ipynb             # 🎓 Caderno do Aluno (Hands-on com lacunas, assert de verificação e gabarito)
 ├── AnalisedeDadoscomPython.ipynb   # 👨‍🏫 Caderno do Instrutor (Roteiro com minutagem, condução e código mestre resolvido)
-├── requirements.txt               # Lista de bibliotecas para execução local
-├── README.md                      # Documento descritivo e guia da oficina
-└── .gitignore                     # Arquivos e pastas ignorados pelo controle de versão
+├── requirements.txt               # 📦 Dependências com versões estritamente testadas
+├── README.md                      # 📖 Documento descritivo e guia da oficina
+└── .gitignore                     # 🛡️ Arquivos ignorados pelo controle de versão
 ```
 
 ---
 
 ## ⚡ Guia Rápido de Atalhos (Google Colab / Jupyter)
 
-| Atalho | Ação |
-| :--- | :--- |
-| `Shift + Enter` | Executa a célula atual e posiciona o cursor na próxima |
-| `Ctrl + Enter` | Executa a célula atual e permanece nela |
-| `Esc + A` | Insere uma nova célula **acima** (Above) |
-| `Esc + B` | Insere uma nova célula **abaixo** (Below) |
-| `Esc + M` | Converte a célula para **Texto / Markdown** |
-| `Esc + Y` | Converte a célula para **Código Python** |
-| `Esc + D + D` | Exclui a célula selecionada |
+| Atalho no Colab | Atalho no Jupyter | Ação |
+| :--- | :--- | :--- |
+| `Shift + Enter` | `Shift + Enter` | Executa a célula atual e avança para a próxima |
+| `Ctrl + Enter` | `Ctrl + Enter` | Executa a célula atual e permanece nela |
+| `Ctrl + M + B` | `Esc + B` | Insere uma nova célula **abaixo** (Below) |
+| `Ctrl + M + A` | `Esc + A` | Insere uma nova célula **acima** (Above) |
+| `Ctrl + M + M` | `Esc + M` | Converte a célula para **Texto / Markdown** |
+| `Ctrl + M + Y` | `Esc + Y` | Converte a célula para **Código Python** |
+| `Ctrl + M + D` | `Esc + D + D` | Exclui a célula selecionada |
 
 ---
 
-## 🤖 Dica Pro: Framework de Prompts para Engenharia (C-P-E-S)
-Sempre que for solicitar código ou depuração para IAs generativas (ChatGPT / Gemini / Copilot), use este padrão:
-
-* **C (Contexto):** "Sou estudante/engenheiro civil/elétrico analisando dados de obras em Python..."
-* **P (Problema):** "Preciso calcular o custo médio acumulado por fornecedor..."
-* **E (Entrada):** "Meu DataFrame possui as colunas `['Item', 'Categoria', 'Custo_Total_R$', 'Fornecedor']`..."
-* **S (Saída):** "Gere o código comentado em Pandas e um gráfico de barras no Matplotlib com títulos e unidades claras."
+## 🛡️ Segurança e Privacidade com IA na Engenharia
+Ao utilizar ferramentas de IA generativa (ChatGPT, Gemini, Claude, Copilot):
+* **Princípio do Sigilo:** Nunca compartilhe tabelas com custos reais de fornecedores, orçamentos confidenciais de licitações, margens de lucro ou dados pessoais de colaboradores (LGPD).
+* **Sanitização de Dados:** Sempre anonimize seus dados antes de solicitar ajuda a uma IA, trocando nomes de empresas por `'Fornecedor A'`, `'Equipamento X'` e valores numéricos por dados sintéticos.
 
 ---
 
 ## 📚 Materiais e Leituras Recomendadas
 * [Documentação Oficial do Pandas](https://pandas.pydata.org/docs/)
-* [Galeria de Exemplos do Matplotlib](https://matplotlib.org/stable/gallery/index.html)
+* [Galeria Oficial do Matplotlib](https://matplotlib.org/stable/gallery/index.html)
+* [Documentação do openpyxl](https://openpyxl.readthedocs.io/)
 * [Python for Data Analysis (Wes McKinney - Criador do Pandas)](https://wesmckinney.com/book/)
 * [Google Colab - Visão Geral e Tutoriais](https://colab.research.google.com/notebooks/intro.ipynb)
 
 ---
 
 <p align="center">
-  <b>Desenvolvido com dedicação por Igor Monte & Pedro Sales para a comunidade de Engenharia.</b>
+  <b>Desenvolvido com rigor técnico e dedicação por Igor Monte & Pedro Sales para a comunidade de Engenharia.</b>
 </p>

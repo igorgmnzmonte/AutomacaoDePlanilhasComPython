@@ -12,9 +12,9 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints*/
 
-# Arquivos gerados durante a execução da oficina (opcional)
-*.xlsx
-*.png
+# Arquivos gerados durante a execução da oficina
+relatorio_executivo_obra.xlsx
+grafico_executivo_custos.png
 
 # IDEs e editores
 .vscode/
