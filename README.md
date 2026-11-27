@@ -42,6 +42,7 @@ Com **Python, Pandas e openpyxl**, você transforma tarefas repetitivas em scrip
 | **3** | **15:40 - 16:15** | 35 min | **Visualização Técnica com Matplotlib** | Anatomia `fig, ax`; gráfico de barras executivo com a API moderna `ax.bar_label()`; leitura de dados de sensores e gráfico de monitoramento térmico com linhas de alarme normativas e destaque visual de pontos críticos. |
 | **4** | **16:15 - 16:45** | 30 min | **Desafio Integrado e openpyxl Profissional** | Resolução do case de auditoria de compras com autoverificação (`assert`); formatação executiva no Excel com `openpyxl` (cabeçalho azul marinho estilizado, larguras automáticas, congelamento de painel `A2`, autofiltro e formato moeda); exportação de gráfico em 300 DPI. |
 | **5** | **16:45 - 17:00** | 15 min | **IA como Co-piloto, Segurança de Dados e Encerramento** | Framework **C-P-E-S** para prompts de engenharia; diagnóstico de erros (*tracebacks*); **diretrizes de segurança, sigilo corporativo e anonimização de dados (LGPD)**; roadmap e próximos passos pós-oficina. |
+| 🏁 | **17:00+** | Extra | **Desafio Final com Auxílio de IA** | Limpeza autônoma de planilha real bagunçada (`desafio_final.xlsx`) com auxílio de prompts C-P-E-S no ChatGPT/Gemini (remoção de duplicatas, tratamento de nulos, padronização textual, conversão de formatos de moeda e visualização). |
 
 ---
 
@@ -83,8 +84,9 @@ jupyter lab
 ```text
 AutomacaoDePlanilhasComPython/
 ├── dados_engenharia.xlsx           # 📊 Planilha Excel real de entrada (Abas: Suprimentos_Obra e Sensores_Operacao)
-├── Guia_do_Aluno.ipynb             # 🎓 Caderno do Aluno (Hands-on com lacunas, assert de verificação e gabarito)
-├── AnalisedeDadoscomPython.ipynb   # 👨‍🏫 Caderno do Instrutor (Roteiro com minutagem, condução e código mestre resolvido)
+├── desafio_final.xlsx              # 🧪 Planilha do Desafio Final com dados reais para higienização via IA
+├── Guia_do_Aluno.ipynb             # 🎓 Caderno do Aluno (Hands-on com lacunas, assert de verificação, comentários detalhados e gabarito)
+├── AnalisedeDadoscomPython.ipynb   # 👨‍🏫 Caderno do Instrutor (Roteiro com minutagem, condução e código mestre comentado linha a linha)
 ├── requirements.txt               # 📦 Dependências com versões estritamente testadas
 ├── README.md                      # 📖 Documento descritivo e guia da oficina
 └── .gitignore                     # 🛡️ Arquivos ignorados pelo controle de versão
